@@ -1,6 +1,6 @@
 # 2D Stress and Strain Rosette Analysis
 
-An interactive web app for EMT 5203 Experimental Stress Analysis. It solves a two-dimensional stress state and reduces the readings of rectangular and delta strain rosettes to principal strains and stresses.
+An interactive web app for  Experimental Stress Analysis. It solves a two-dimensional stress state and reduces the readings of rectangular and delta strain rosettes to principal strains and stresses.
 
 **Live app:** add the GitHub Pages link here after deployment
 
